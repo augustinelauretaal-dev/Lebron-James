@@ -15,7 +15,7 @@ function AnimatedCounter({ value, suffix = '' }: { value: number; suffix?: strin
     if (isInView) {
       const controls = animate(count, value, {
         duration: 2.5,
-        ease: [0.16, 1, 0.3, 1], // Custom cubic-bezier for smooth finish
+        ease: [0.16, 1, 0.3, 1] as [number, number, number, number], // Custom cubic-bezier for smooth finish
       });
       return controls.stop;
     }
